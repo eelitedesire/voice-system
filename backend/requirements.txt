@@ -1,20 +1,29 @@
-fastapi==0.109.0
-uvicorn==0.27.0
-python-multipart==0.0.6
-speechbrain==0.5.16
-torch==2.2.2
-torchaudio==2.2.2
-faster-whisper==1.0.3
-numpy==1.26.4
-scipy==1.11.4
-soundfile==0.12.1
-requests>=2.32.0
-huggingface-hub<1.0.0
-pydub==0.25.1
-setuptools==70.0.0
-webrtcvad==2.0.10
-websockets==12.0
+# Production Voice System Requirements
 
-# New dependencies for advanced diarization
-pyannote.audio==3.1.1
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Audio & ML
+torch==2.1.0
+torchaudio==2.1.0
+numpy==1.24.3
+scipy==1.11.4
+soundfile>=0.10.2,<0.11
+
+# Speech Processing
+faster-whisper==0.10.0
+pyannote.audio==2.1.1
+speechbrain==0.5.15
+webrtcvad==2.0.10
+
+# Speaker Embedding
 scikit-learn==1.3.2
+
+# Database
+# sqlite3  # Built-in with Python
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
